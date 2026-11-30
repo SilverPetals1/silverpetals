@@ -1,5 +1,19 @@
 export const DECOR_DB = [
     {
+        id: "blog-pit-boss-vs-z-grills",
+        title: "Pit Boss vs Z Grills: The Best Budget Pellet Smokers Go Head-to-Head",
+        category: "kitchen",
+        categoryLabel: "Kitchen",
+        image: "/assets/pit-boss-vs-z-grills-main.jpg",
+        saves: 362400,
+        description: "Pit Boss vs Z Grills: Compare cooking performance, temperature control, hopper capacity, Wi-Fi, searing, and warranty to find the best budget pellet smoker.",
+        link: "blog-pit-boss-vs-z-grills.html",
+        colors: ["#B23A22", "#9C6644", "#DDA15E", "#FAF8F5"],
+        steps: [
+            "Compare Pit Boss and Z Grills pellet smokers on direct flame searing, PID temperature controllers, hopper capacity, and overall value with verified Amazon links."
+        ]
+    },
+    {
         id: "blog-best-wood-for-smoking-meat",
         title: "Best Wood for Smoking Meat: Top 9 Picks for Better BBQ Flavor",
         category: "kitchen",
