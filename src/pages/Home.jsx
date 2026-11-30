@@ -165,7 +165,7 @@ export default function Home({
   return (
     <>
       {featuredItem && (() => {
-        const featSlug = featuredItem.link ? featuredItem.link.replace('.html', '').replace(/^blog-/, '') : null
+        const featSlug = (featuredItem.link || featuredItem.url) ? (featuredItem.link ? featuredItem.link.replace('.html', '').replace(/^blog-/, '') : featuredItem.url.replace('/blog/', '')) : null
         const featHref = featSlug ? `/blog/${featSlug}` : '#'
         return (
           <div className="featured-hero-container">
@@ -249,7 +249,7 @@ export default function Home({
             <div id="masonry-grid" className="masonry-grid">
             {visibleItems.map((item, idx) => {
               const isPinned = savedPins.includes(item.id)
-              const slug = item.link ? item.link.replace('.html', '').replace(/^blog-/, '') : null
+              const slug = (item.link || item.url) ? (item.link ? item.link.replace('.html', '').replace(/^blog-/, '') : item.url.replace('/blog/', '')) : null
               const href = slug ? `/blog/${slug}` : '#'
               const delay = idx < 8 ? `${idx * 0.03}s` : '0s'
               return (

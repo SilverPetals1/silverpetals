@@ -7,7 +7,11 @@ export const DECOR_DB = [
         image: "/assets/camp-chef-vs-traeger-main.jpg",
         saves: 295400,
         description: "Camp Chef vs Traeger: Compare smoke flavor, temperature control, cooking space, smart features, cleanup, and warranty to choose the best pellet grill for your backyard.",
-        url: "/blog/camp-chef-vs-traeger-pellet-grills"
+        link: "blog-camp-chef-vs-traeger-pellet-grills.html",
+        colors: ["#B23A22", "#DDA15E", "#2B2B2B", "#FAF8F5"],
+        steps: [
+            "Compare Camp Chef vs Traeger pellet grills across smoke control, PID accuracy, hopper capacity, and warranty with verified Amazon affiliate links."
+        ]
     },
     {
         id: "blog-green-mountain-grills-vs-traeger",
