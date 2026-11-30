@@ -1,5 +1,15 @@
 export const DECOR_DB = [
     {
+        id: "blog-camp-chef-vs-traeger-pellet-grills",
+        title: "Camp Chef vs Traeger: Which Pellet Grill Should You Buy in 2027?",
+        category: "kitchen",
+        categoryLabel: "Kitchen",
+        image: "/assets/camp-chef-vs-traeger-main.jpg",
+        saves: 295400,
+        description: "Camp Chef vs Traeger: Compare smoke flavor, temperature control, cooking space, smart features, cleanup, and warranty to choose the best pellet grill for your backyard.",
+        url: "/blog/camp-chef-vs-traeger-pellet-grills"
+    },
+    {
         id: "blog-green-mountain-grills-vs-traeger",
         title: "Green Mountain Grills vs Traeger: Which Pellet Grill Should You Buy?",
         category: "kitchen",
