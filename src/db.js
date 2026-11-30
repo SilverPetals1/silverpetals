@@ -1,5 +1,19 @@
 export const DECOR_DB = [
     {
+        id: "blog-green-mountain-grills-vs-traeger",
+        title: "Green Mountain Grills vs Traeger: Which Pellet Grill Should You Buy?",
+        category: "kitchen",
+        categoryLabel: "Kitchen",
+        image: "/assets/green-mountain-grills-vs-traeger-main.jpg",
+        saves: 284500,
+        description: "Green Mountain Grills vs Traeger: Compare cooking space, temperature control, Wi-Fi, pellet hopper capacity, searing options, and warranty to find the best pellet grill.",
+        link: "blog-green-mountain-grills-vs-traeger.html",
+        colors: ["#2B2B2B", "#DDA15E", "#8C6843", "#FAF8F5"],
+        steps: [
+            "Compare Green Mountain Grills vs Traeger pellet smokers, evaluating temperature range up to 550°F, WiFIRE app controls, cooking capacity, and warranty terms with verified Amazon links."
+        ]
+    },
+    {
         id: "blog-pit-boss-vs-z-grills",
         title: "Pit Boss vs Z Grills: The Best Budget Pellet Smokers Go Head-to-Head",
         category: "kitchen",
