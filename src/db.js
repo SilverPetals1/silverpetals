@@ -1,5 +1,19 @@
 export const DECOR_DB = [
     {
+        id: "blog-best-robot-vacuums-for-pet-hair",
+        title: "Best Robot Vacuums for Pet Hair in 2027: 7 Tested Picks for Every Budget",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/best-robot-vacuums-for-pet-hair-main.jpg",
+        saves: 342800,
+        description: "Looking for the best robot vacuum for pet hair in 2027? Compare 7 top-rated options for carpets, hardwood floors, heavy shedding, and different budgets.",
+        link: "blog-best-robot-vacuums-for-pet-hair.html",
+        colors: ["#2B2B2B", "#E8DFD5", "#C29B70", "#FAF8F5"],
+        steps: [
+            "Compare 7 top robot vacuums for pet hair across suction power, anti-tangle brushrolls, self-emptying docks, and obstacle avoidance with verified Amazon links."
+        ]
+    },
+    {
         id: "blog-30-practical-shoe-storage-solutions",
         title: "30 Practical Shoe Storage Solutions for an Organized Closet",
         category: "living-room",

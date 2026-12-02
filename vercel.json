@@ -137,6 +137,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/7-best-robot-vacuums-for-pet-hair",
+      "destination": "/blog/best-robot-vacuums-for-pet-hair",
+      "permanent": true
+    },
+    {
       "source": "/blog/practical-shoe-storage-solutions",
       "destination": "/blog/30-practical-shoe-storage-solutions",
       "permanent": true
