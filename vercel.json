@@ -137,6 +137,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/practical-shoe-storage-solutions",
+      "destination": "/blog/30-practical-shoe-storage-solutions",
+      "permanent": true
+    },
+    {
       "source": "/blog/tiny-apartment-cozy-essentials",
       "destination": "/blog/20-tiny-apartment-cozy-essentials",
       "permanent": true

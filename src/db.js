@@ -1,13 +1,13 @@
 export const DECOR_DB = [
     {
-        id: "blog-practical-shoe-storage-solutions",
+        id: "blog-30-practical-shoe-storage-solutions",
         title: "30 Practical Shoe Storage Solutions for an Organized Closet",
         category: "living-room",
         categoryLabel: "Living Room",
         image: "/assets/practical-shoe-storage-solutions-main.jpg",
         saves: 318200,
         description: "Discover 30 practical shoe storage solutions to organize your closet, save space, protect your footwear, and create a clean, clutter-free home.",
-        link: "blog-practical-shoe-storage-solutions.html",
+        link: "blog-30-practical-shoe-storage-solutions.html",
         colors: ["#E8DFD5", "#C29B70", "#FFFFFF", "#4A4A4A"],
         steps: [
             "Explore 30 space-saving shoe storage solutions with real Amazon organizers, clear shoe boxes, rotating racks, and slim entryway cabinets."
