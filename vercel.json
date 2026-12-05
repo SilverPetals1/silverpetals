@@ -137,6 +137,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/7-best-accent-chairs-for-small-living-rooms",
+      "destination": "/blog/best-accent-chairs-for-small-living-rooms",
+      "permanent": true
+    },
+    {
       "source": "/blog/7-best-robot-vacuums-for-pet-hair",
       "destination": "/blog/best-robot-vacuums-for-pet-hair",
       "permanent": true

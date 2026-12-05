@@ -1,5 +1,19 @@
 export const DECOR_DB = [
     {
+        id: "blog-best-accent-chairs-for-small-living-rooms",
+        title: "Best Accent Chairs for Small Living Rooms: 7 Stylish Picks for Every Budget",
+        category: "living-room",
+        categoryLabel: "Living Room",
+        image: "/assets/best-accent-chairs-for-small-living-rooms-main.jpg",
+        saves: 356400,
+        description: "Discover the best accent chairs for small living rooms, including compact barrel chairs, swivel chairs, mid-century designs, and budget-friendly options.",
+        link: "blog-best-accent-chairs-for-small-living-rooms.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: [
+            "Compare 7 compact accent chairs for small living rooms across barrel, swivel, armless, mid-century, and Scandinavian designs with verified Amazon links."
+        ]
+    },
+    {
         id: "blog-best-robot-vacuums-for-pet-hair",
         title: "Best Robot Vacuums for Pet Hair in 2027: 7 Tested Picks for Every Budget",
         category: "home-decor",
