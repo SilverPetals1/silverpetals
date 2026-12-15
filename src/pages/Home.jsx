@@ -1,7 +1,6 @@
 import React from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { DECOR_DB } from '../db'
-import Adsterra468x60 from '../components/Adsterra468x60'
 
 export default function Home({
   activeCategory,
@@ -245,7 +244,6 @@ export default function Home({
           </div>
         ) : (
           <>
-            <Adsterra468x60 />
             <div id="masonry-grid" className="masonry-grid">
             {visibleItems.map((item, idx) => {
               const isPinned = savedPins.includes(item.id)

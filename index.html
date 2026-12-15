@@ -49,7 +49,6 @@
     <!-- Preconnect for Critical External Domains -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://bauval.org" />
 
     <!-- Highly-Optimized Google Fonts Loading (Non-Render-Blocking) -->
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" />
@@ -90,23 +89,7 @@
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
 
-    <!-- Deferred Adsterra Social Bar & Popunder Script (Loads smoothly after main content) -->
-    <script>
-      (function() {
-        function loadAdScript() {
-          var s = document.createElement('script');
-          s.src = 'https://bauval.org/14/fe6a3f51e9f1abcbee060edbbf52da15';
-          s.async = true;
-          document.body.appendChild(s);
-        }
-        if (window.requestIdleCallback) {
-          window.requestIdleCallback(loadAdScript, { timeout: 2500 });
-        } else {
-          window.addEventListener('load', function() {
-            setTimeout(loadAdScript, 1200);
-          });
-        }
-      })();
-    </script>
+    
+    
   </body>
 </html>

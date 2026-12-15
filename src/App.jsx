@@ -7,7 +7,6 @@ import BoardDrawer from './components/BoardDrawer'
 import DetailsModal from './components/DetailsModal'
 import Home from './pages/Home'
 import Blog from './pages/Blog'
-import AdsterraStickyFooter from './components/AdsterraStickyFooter'
 import { DECOR_DB } from './db'
 
 export default function App() {
@@ -189,8 +188,6 @@ export default function App() {
         savedPins={savedPins}
         onTogglePin={handleTogglePin}
       />
-
-      <AdsterraStickyFooter />
     </>
   )
 }
