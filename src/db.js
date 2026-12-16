@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-7-best-13-piece-kitchen-knife-sets-anti-rust-coating",
+        title: "7 Best 13-Piece Kitchen Knife Sets with Anti-Rust Coating",
+        category: "kitchen",
+        categoryLabel: "Kitchen",
+        image: "/assets/7-best-13-piece-kitchen-knife-sets-anti-rust-coating-main.jpg",
+        saves: 0,
+        description: "Compare 7 thirteen-piece kitchen knife sets with healthy anti-rust coating, from Astercook and Hancorys blade-guard sets to premium GreenPan and Ninja block sets.",
+        link: "blog-7-best-13-piece-kitchen-knife-sets-anti-rust-coating.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 thirteen-piece kitchen knife sets with healthy anti-rust coating, from Astercook and Hancorys blade-guard sets to premium GreenPan and Ninja block sets."]
+    },
+
+    {
         id: "blog-7-best-espresso-machines-for-home",
         title: "7 Best Espresso Machines for Home",
         category: "kitchen",
