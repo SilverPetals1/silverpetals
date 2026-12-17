@@ -1,5 +1,66 @@
 export const DECOR_DB = [
     {
+        id: "blog-7-best-cold-plunge-tubs-for-home",
+        title: "7 Best Cold Plunge Tubs for Home",
+        category: "outdoor",
+        categoryLabel: "Outdoor",
+        image: "/assets/7-best-cold-plunge-tubs-for-home-main.jpg",
+        saves: 0,
+        description: "Compare 7 cold plunge tubs for home, from chiller bundles that hold cold water daily to insulated rigid tubs for ice-based plunging in a garage or patio.",
+        link: "blog-7-best-cold-plunge-tubs-for-home.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 cold plunge tubs for home, from chiller bundles that hold cold water daily to insulated rigid tubs for ice-based plunging in a garage or patio."]
+    },
+    {
+        id: "blog-7-best-infrared-sauna-blankets",
+        title: "7 Best Infrared Sauna Blankets",
+        category: "bedroom",
+        categoryLabel: "Bedroom",
+        image: "/assets/7-best-infrared-sauna-blankets-main.jpg",
+        saves: 0,
+        description: "Compare 7 infrared sauna blankets for home, from low-EMF premium blankets with crystal layers to roomy far-infrared models with timers and armholes.",
+        link: "blog-7-best-infrared-sauna-blankets.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 infrared sauna blankets for home, from low-EMF premium blankets with crystal layers to roomy far-infrared models with timers and armholes."]
+    },
+    {
+        id: "blog-7-best-red-light-therapy-panels-for-home",
+        title: "7 Best Red Light Therapy Panels for Home",
+        category: "bedroom",
+        categoryLabel: "Bedroom",
+        image: "/assets/7-best-red-light-therapy-panels-for-home-main.jpg",
+        saves: 0,
+        description: "Compare 7 red light therapy panels for home, from full-body quad-chip panels to modular half-body panels for a bedroom wellness corner.",
+        link: "blog-7-best-red-light-therapy-panels-for-home.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 red light therapy panels for home, from full-body quad-chip panels to modular half-body panels for a bedroom wellness corner."]
+    },
+    {
+        id: "blog-7-best-portable-power-stations-for-home-backup",
+        title: "7 Best Portable Power Stations for Home Backup",
+        category: "living-room",
+        categoryLabel: "Living Room",
+        image: "/assets/7-best-portable-power-stations-for-home-backup-main.jpg",
+        saves: 0,
+        description: "Compare 7 portable power stations for home backup, from fast-charging 1kWh units for fridges and laptops to expandable 2-3.6kWh stations for longer outages.",
+        link: "blog-7-best-portable-power-stations-for-home-backup.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 portable power stations for home backup, from fast-charging 1kWh units for fridges and laptops to expandable 2-3.6kWh stations for longer outages."]
+    },
+    {
+        id: "blog-7-best-rowing-machines-for-home-gym",
+        title: "7 Best Rowing Machines for Home Gym",
+        category: "living-room",
+        categoryLabel: "Living Room",
+        image: "/assets/7-best-rowing-machines-for-home-gym-main.jpg",
+        saves: 0,
+        description: "Compare 7 rowing machines for home gyms, from the air-resistance Concept2 standard to quiet magnetic and water rowers that store upright.",
+        link: "blog-7-best-rowing-machines-for-home-gym.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 7 rowing machines for home gyms, from the air-resistance Concept2 standard to quiet magnetic and water rowers that store upright."]
+    },
+
+    {
         id: "blog-7-best-13-piece-kitchen-knife-sets-anti-rust-coating",
         title: "7 Best 13-Piece Kitchen Knife Sets with Anti-Rust Coating",
         category: "kitchen",
