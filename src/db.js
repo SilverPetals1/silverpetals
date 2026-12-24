@@ -1,5 +1,66 @@
 export const DECOR_DB = [
     {
+        id: "blog-5-best-automatic-cat-litter-boxes",
+        title: "5 Best Automatic Cat Litter Boxes for Odor-Free Homes",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/5-best-automatic-cat-litter-boxes-main.jpg",
+        saves: 0,
+        description: "Compare 5 automatic cat litter boxes by odor control, app features, entry style and waste capacity for cleaner, low-maintenance homes.",
+        link: "blog-5-best-automatic-cat-litter-boxes.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 5 automatic cat litter boxes by odor control, app features, entry style and waste capacity for cleaner, low-maintenance homes."]
+    },
+    {
+        id: "blog-5-best-hydroponic-indoor-gardens",
+        title: "5 Best Hydroponic Indoor Gardens for Fresh Herbs at Home",
+        category: "kitchen",
+        categoryLabel: "Kitchen",
+        image: "/assets/5-best-hydroponic-indoor-gardens-main.jpg",
+        saves: 0,
+        description: "Compare 5 hydroponic indoor gardens by pod count, LED light, app control and countertop size for herbs and greens year-round.",
+        link: "blog-5-best-hydroponic-indoor-gardens.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 5 hydroponic indoor gardens by pod count, LED light, app control and countertop size for herbs and greens year-round."]
+    },
+    {
+        id: "blog-5-best-portable-sauna-tents-for-home",
+        title: "5 Best Portable Sauna Tents for Home Steam Sessions",
+        category: "bathroom",
+        categoryLabel: "Bathroom",
+        image: "/assets/5-best-portable-sauna-tents-for-home-main.jpg",
+        saves: 0,
+        description: "Compare 5 portable sauna tents by steamer size, temperature levels, chair included and one or two person capacity for home use.",
+        link: "blog-5-best-portable-sauna-tents-for-home.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 5 portable sauna tents by steamer size, temperature levels, chair included and one or two person capacity for home use."]
+    },
+    {
+        id: "blog-5-best-baby-monitors",
+        title: "5 Best Baby Monitors for Clear Night Vision and Alerts",
+        category: "bedroom",
+        categoryLabel: "Bedroom",
+        image: "/assets/5-best-baby-monitors-main.jpg",
+        saves: 0,
+        description: "Compare 5 baby monitors by camera quality, WiFi or no-WiFi use, display size and sleep tracking for calmer nights.",
+        link: "blog-5-best-baby-monitors.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 5 baby monitors by camera quality, WiFi or no-WiFi use, display size and sleep tracking for calmer nights."]
+    },
+    {
+        id: "blog-5-best-carry-on-luggage",
+        title: "5 Best Carry-On Luggage for Smooth Airport Travel",
+        category: "outdoor",
+        categoryLabel: "Outdoor",
+        image: "/assets/5-best-carry-on-luggage-main.jpg",
+        saves: 0,
+        description: "Compare 5 carry-on suitcases by shell material, spinner wheels, expandability and cabin size for frequent flyers.",
+        link: "blog-5-best-carry-on-luggage.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Compare 5 carry-on suitcases by shell material, spinner wheels, expandability and cabin size for frequent flyers."]
+    },
+
+    {
         id: "blog-5-best-outdoor-storage-boxes",
         title: "5 Best Outdoor Storage Boxes for Patios and Decks",
         category: "outdoor",
