@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-15-best-smartphones-2027",
+        title: "15 Best Smartphones of 2027: Top Picks for Every Budget and Need",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/15-best-smartphones-2027-main.jpg",
+        saves: 0,
+        description: "Explore the 15 best smartphones of 2027, from premium iPhones and Samsung flagships to Google Pixel cameras, gaming phones, foldables, and budget-friendly options.",
+        link: "blog-15-best-smartphones-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Explore the 15 best smartphones of 2027, from premium iPhones and Samsung flagships to Google Pixel cameras, gaming phones, foldables, and budget-friendly options."]
+    },
+
+    {
         id: "blog-10-best-gel-pens",
         title: "10 Best Gel Pens for Smooth Writing, Journaling & Everyday Use",
         category: "home-decor",
