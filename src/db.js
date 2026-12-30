@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-10-best-gel-pens",
+        title: "10 Best Gel Pens for Smooth Writing, Journaling & Everyday Use",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/10-best-gel-pens-main.jpg",
+        saves: 0,
+        description: "Discover the 10 best gel pens for smooth writing, school, office notes, journaling, and creative projects. Compare popular options and find your perfect pen.",
+        link: "blog-10-best-gel-pens.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 10 best gel pens for smooth writing, school, office notes, journaling, and creative projects. Compare popular options and find your perfect pen."]
+    },
+
+    {
         id: "blog-5-best-automatic-cat-litter-boxes",
         title: "5 Best Automatic Cat Litter Boxes for Odor-Free Homes",
         category: "home-decor",
