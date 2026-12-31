@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-12-best-facial-cleansers",
+        title: "12 Best Facial Cleansers for Fresh, Healthy-Looking Skin",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/12-best-facial-cleansers-main.jpg",
+        saves: 0,
+        description: "Discover 12 facial cleansers for dry, oily, sensitive and combination skin, from gentle drugstore favorites to refreshing gel formulas.",
+        link: "blog-12-best-facial-cleansers.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover 12 facial cleansers for dry, oily, sensitive and combination skin, from gentle drugstore favorites to refreshing gel formulas."]
+    },
+
+    {
         id: "blog-17-best-face-masks-to-renew-and-revitalize-skin",
         title: "17 Best Face Masks to Renew and Revitalize Skin",
         category: "home-decor",
