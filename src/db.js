@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-12-best-pillows-for-neck-pain",
+        title: "12 Best Pillows for Neck Pain: Supportive, Comfortable & Cooling Picks",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/12-best-pillows-for-neck-pain-main.jpg",
+        saves: 0,
+        description: "Discover the 12 best pillows for neck pain, including cervical memory foam, adjustable, latex, and cooling pillows for side and back sleepers.",
+        link: "blog-12-best-pillows-for-neck-pain.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 12 best pillows for neck pain, including cervical memory foam, adjustable, latex, and cooling pillows for side and back sleepers."]
+    },
+
+    {
         id: "blog-15-best-smartphones-2027",
         title: "15 Best Smartphones of 2027: Top Picks for Every Budget and Need",
         category: "home-decor",
