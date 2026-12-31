@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-15-best-headphones-2027",
+        title: "15 Best Headphones of 2027: Top Wireless, Noise-Cancelling & Budget Picks",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/15-best-headphones-2027-main.jpg",
+        saves: 0,
+        description: "Discover the 15 best headphones of 2027, including premium noise-cancelling, wireless, budget, and wired picks from Sony, Bose, Apple, and Sennheiser.",
+        link: "blog-15-best-headphones-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 15 best headphones of 2027, including premium noise-cancelling, wireless, budget, and wired picks from Sony, Bose, Apple, and Sennheiser."]
+    },
+
+    {
         id: "blog-12-best-pillows-for-neck-pain",
         title: "12 Best Pillows for Neck Pain: Supportive, Comfortable & Cooling Picks",
         category: "home-decor",
