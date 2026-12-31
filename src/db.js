@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-13-best-sunscreens-for-face-2027",
+        title: "13 Best Sunscreens for Face in 2027: Top Picks for Every Skin Type",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/13-best-sunscreens-for-face-2027-main.jpg",
+        saves: 0,
+        description: "Discover the 13 best sunscreens for face in 2027, including lightweight SPF 50 formulas for oily, dry, acne-prone, and sensitive skin.",
+        link: "blog-13-best-sunscreens-for-face-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 13 best sunscreens for face in 2027, including lightweight SPF 50 formulas for oily, dry, acne-prone, and sensitive skin."]
+    },
+
+    {
         id: "blog-11-best-posture-correctors-2027",
         title: "11 Best Posture Correctors of 2027: Top Picks for Better Posture and Everyday Support",
         category: "home-decor",
