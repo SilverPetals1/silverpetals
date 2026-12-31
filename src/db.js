@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-14-best-hair-dryers-2027",
+        title: "14 Best Hair Dryers of 2027, Tested and Approved",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/14-best-hair-dryers-2027-main.jpg",
+        saves: 0,
+        description: "Discover the 14 best hair dryers of 2027 for every hair type and budget. Compare Dyson, Shark, T3, ghd, and affordable top-rated options.",
+        link: "blog-14-best-hair-dryers-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 14 best hair dryers of 2027 for every hair type and budget. Compare Dyson, Shark, T3, ghd, and affordable top-rated options."]
+    },
+
+    {
         id: "blog-16-best-wireless-earbuds-2027",
         title: "16 Best Wireless Earbuds of 2027: Top Picks for Sound, Comfort & Battery Life",
         category: "home-decor",
