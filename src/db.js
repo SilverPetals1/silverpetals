@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-17-best-face-masks-to-renew-and-revitalize-skin",
+        title: "17 Best Face Masks to Renew and Revitalize Skin",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/17-best-face-masks-to-renew-and-revitalize-skin-main.jpg",
+        saves: 0,
+        description: "Discover 17 of the best face masks for glowing, hydrated, and refreshed skin. Explore hydrating, brightening, clay, exfoliating, and overnight masks.",
+        link: "blog-17-best-face-masks-to-renew-and-revitalize-skin.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover 17 of the best face masks for glowing, hydrated, and refreshed skin. Explore hydrating, brightening, clay, exfoliating, and overnight masks."]
+    },
+
+    {
         id: "blog-14-best-hair-dryers-2027",
         title: "14 Best Hair Dryers of 2027, Tested and Approved",
         category: "home-decor",
