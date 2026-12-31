@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-11-best-posture-correctors-2027",
+        title: "11 Best Posture Correctors of 2027: Top Picks for Better Posture and Everyday Support",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/11-best-posture-correctors-2027-main.jpg",
+        saves: 0,
+        description: "Discover the 11 best posture correctors of 2027, including adjustable back braces, wearable posture trainers, supportive clothing, and budget-friendly options.",
+        link: "blog-11-best-posture-correctors-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 11 best posture correctors of 2027, including adjustable back braces, wearable posture trainers, supportive clothing, and budget-friendly options."]
+    },
+
+    {
         id: "blog-15-best-headphones-2027",
         title: "15 Best Headphones of 2027: Top Wireless, Noise-Cancelling & Budget Picks",
         category: "home-decor",
