@@ -1,5 +1,18 @@
 export const DECOR_DB = [
     {
+        id: "blog-16-best-wireless-earbuds-2027",
+        title: "16 Best Wireless Earbuds of 2027: Top Picks for Sound, Comfort & Battery Life",
+        category: "home-decor",
+        categoryLabel: "Home Decor",
+        image: "/assets/16-best-wireless-earbuds-2027-main.jpg",
+        saves: 0,
+        description: "Discover the 16 best wireless earbuds of 2027, including premium noise-cancelling, budget-friendly, workout, and all-day listening options.",
+        link: "blog-16-best-wireless-earbuds-2027.html",
+        colors: ["#E8DFD5", "#6B705C", "#C29B70", "#FAF8F5"],
+        steps: ["Discover the 16 best wireless earbuds of 2027, including premium noise-cancelling, budget-friendly, workout, and all-day listening options."]
+    },
+
+    {
         id: "blog-13-best-sunscreens-for-face-2027",
         title: "13 Best Sunscreens for Face in 2027: Top Picks for Every Skin Type",
         category: "home-decor",
